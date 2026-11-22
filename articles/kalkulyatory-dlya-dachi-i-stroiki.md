@@ -49,6 +49,7 @@ images:
 
 ## Кровля и фасады
 
+- [Сток из водосточной трубы](https://mir-doma.pro/voda-iz-vodostochnoy-truby-ot-doma/#voda-iz-vodostochnoy-truby-ot-doma-calc) — объём воды за дождь по площади кровли.
 - [Материал для обшивки дома](https://mir-doma.pro/chem-obshit-dom-snaruzhi/#mdFoCalc) — площадь и расход по выбранному материалу.
 - [Краска для фасада](https://mir-doma.pro/chem-pokrasit-fasad/#mdPfCalc) — количество краски по площади и числу слоёв.
 - [Кровельные материалы](https://mir-doma.pro/chem-pokryt-kryshu-dachi/#mdRoofCalc) — расход материала по площади и уклону кровли.
@@ -87,6 +88,7 @@ images:
 
 ## Электрика и сантехника
 
+- [Вода в дачном водопроводе](https://mir-doma.pro/zapusk-vodoprovoda-na-dache-posle-zimy/#zapusk-vodoprovoda-na-dache-posle-zimy-calc) — объём прямой трубы по внутреннему диаметру и длине.
 - [Объём септика](https://mir-doma.pro/septik-dlya-dachi/#mdSeptCalc) — объём по СП 32.13330 (3 суточных притока) и частота откачки накопительной ёмкости.
 - [Электропроводка на даче](https://mir-doma.pro/skhema-elektroprovodki-na-dache/#mdEpCalc) — сечение кабеля и номинал автомата по нагрузке.
 - [Мощность стабилизатора](https://mir-doma.pro/kakoy-stabilizator-napryazheniya-vybrat/#mdStCalc) — мощность стабилизатора напряжения по нагрузке приборов и качеству сети.
@@ -94,6 +96,8 @@ images:
 
 ## Водоемы и системы полива
 
+- [Объём поверхностного стока](https://mir-doma.pro/otvod-vody-s-uchastka-bez-kanavy/#otvod-vody-s-uchastka-bez-kanavy-calc) — литры воды за дождь по площади сбора.
+- [Рабочая точка дренажного насоса](https://mir-doma.pro/drenazhnyy-nasos-dlya-kolodtsa/#drenazhnyy-nasos-dlya-kolodtsa-calc) — требуемый расход при подъёме и потерях в трассе.
 - [Кессон для скважины](https://mir-doma.pro/kesson-dlya-skvazhiny-svoimi-rukami/#mdKsCalc) — глубина кессона по промерзанию, объём котлована, бетон на плиту и утеплитель.
 - [Объём воды в системе полива](https://mir-doma.pro/konservaciya-poliva-na-zimu/#mdKpCalc) — сколько воды должно вытечь из ленты, трубок ПНД и шлангов при сливе на зиму.
 - [Утепление колодца](https://mir-doma.pro/kak-uteplit-kolodec-na-zimu/#mdUkCalc) — сколько плит ЭППС нужно на кольца снаружи, утеплённую отмостку и крышку под ваш размер колец.
@@ -125,6 +129,7 @@ images:
 
 ## Газоны и дорожки
 
+- [Подсыпка для ремонта плитки](https://mir-doma.pro/remont-prosevshey-trotuarnoy-plitki/#remont-prosevshey-trotuarnoy-plitki-calc) — объём слоя после перекладки.
 - [Сравнение садовых дорожек](https://mir-doma.pro/sadovye-dorozhki-svoimi-rukami/#mdSdCalc) — выемка грунта, щебень, песок, бордюр, геотекстиль и покрытие для плитки, бетона, щебня и спилов на вашу длину и грунт.
 - [Щебень для дорожки](https://mir-doma.pro/dorozhka-iz-shchebnya-svoimi-rukami/#mdShCalc) — объём щебня по длине, ширине и толщине пирога.
 - [Тротуарная плитка](https://mir-doma.pro/raschet-trotuarnoy-plitki/#mdTpCalc) — количество плитки с запасом на подрезку.
@@ -134,6 +139,7 @@ images:
 
 ## Ландшафтный дизайн
 
+- [Грунт для поднятия участка](https://mir-doma.pro/raschet-grunta-dlya-podnyatiya-uchastka/#raschet-grunta-dlya-podnyatiya-uchastka-calc) — объём отсыпки по зонам.
 - [Дренажная траншея](https://mir-doma.pro/drenazh-uchastka-na-glinistoy-pochve/#mdDrCalc) — объём земляных работ и щебня на дренаж участка.
 - [Планировка участка 15 соток](https://mir-doma.pro/planirovka-uchastka-15-sotok/#md15Calc) — сколько земли займут дом, баня, гараж, теплицы и сад и что останется под огород и отдых.
 - [Планировка участка 6 соток](https://mir-doma.pro/planirovka-uchastka-6-sotok/#md6Calc) — влезет ли отдельная баня в 8 м от дома и сколько останется под огород.
@@ -169,6 +175,9 @@ images:
 
 ## Овощи и зелень
 
+- [Расход энергии фитолампы](https://mir-doma.pro/fitolampa-dlya-rassady-na-podokonnike/#fitolampa-dlya-rassady-na-podokonnike-calc) — киловатт-часы по мощности и графику работы.
+- [Дата посева рассады](https://mir-doma.pro/kalkulyator-poseva-rassady/#kalkulyator-poseva-rassady-calc) — обратный отсчёт от предполагаемой высадки.
+- [Укрывное полотно для теплицы](https://mir-doma.pro/rassada-v-teplitse-pri-zamorozkah/#rassada-v-teplitse-pri-zamorozkah-calc) — площадь отреза по замеру дуг и грядки.
 - [Чеснок под зиму](https://mir-doma.pro/chesnok-pod-zimu/#mdChCalc) — сколько зубков встанет на грядку и сколько головок отложить на посадку.
 - [Серные шашки на теплицу](https://mir-doma.pro/obrabotka-teplicy-osenyu/#mdTsCalc) — объём арочной теплицы или домика и число шашек на осеннюю обработку.
 - [Грядка-короб](https://mir-doma.pro/gryadki-koroba-iz-dosok-svoimi-rukami/#mdGkCalc) — доски и объём грунта на грядку-короб по размерам.
@@ -183,6 +192,7 @@ images:
 
 ## Умный дом и автоматика для дачи
 
+- [Резерв питания датчика протечки](https://mir-doma.pro/uvedomlenie-o-protechke-na-dache/#uvedomlenie-o-protechke-na-dache-calc) — ориентир времени работы цепочки оповещения.
 - [Трафик 4G-камеры](https://mir-doma.pro/videonablyudenie-na-dache-svoimi-rukami/#mdVnCalc) — расход мобильного трафика в месяц по разрешению видео.
 - [Зоны GSM-сигнализации](https://mir-doma.pro/gsm-signalizaciya-dlya-dachi-svoimi-rukami/#mdGsCalc) — количество зон и подбор ёмкости панели.
 - [Трафик интернета на даче](https://mir-doma.pro/internet-na-dachu/#mdNetCalc) — сколько гигабайт уходит за месяц и какой тариф брать.
