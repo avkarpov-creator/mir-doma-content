@@ -116,12 +116,12 @@ images:
 </div>
 <div class="md-dr__res">
 <div class="md-dr__resitem"><span>Объём выемки грунта</span><b id="drDigOut">4,8 м³</b></div>
-<div class="md-dr__resitem"><span>Щебень (обсыпка)</span><b id="drGravel">4,3 м³</b></div>
+<div class="md-dr__resitem"><span>Щебень (обсыпка)</span><b id="drGravel">3,81 м³</b></div>
 <div class="md-dr__resitem"><span>Труба</span><b id="drPipe">20 м</b></div>
 <div class="md-dr__resitem"><span>Геотекстиль</span><b id="drGeo">32 м²</b></div>
 <div class="md-dr__resitem" id="drCostWrap" hidden><span>Стоимость щебня</span><b id="drCost">—</b></div>
 </div>
-<p class="md-dr__note">Щебень считается как 90% объёма траншеи — остальное занимают труба и верхний слой обратной засыпки грунтом. Здесь учтено полотно по дну и двум стенкам. Верх обсыпки и нахлёст посчитайте в <a href="https://mir-doma.pro/geotekstil-dlya-drenazha/">калькуляторе раскроя геотекстиля</a>.</p>
+<p class="md-dr__note">Расчёт для прямоугольной траншеи с одной трубой наружным диаметром 110 мм и слоем грунта 10 см сверху. Из объёма траншеи вычтены верхний слой и объём трубы по наружному диаметру. Результат указан без запаса на закупку. Здесь учтено полотно по дну и двум стенкам. Верх обсыпки и нахлёст посчитайте в <a href="https://mir-doma.pro/geotekstil-dlya-drenazha/">калькуляторе раскроя геотекстиля</a>.</p>
 <div class="md-dr__actions">
 <button type="button" id="drCopy" class="md-dr__btn md-dr__btn--main">Скопировать результат</button>
 <a id="drVk" class="md-dr__btn md-dr__btn--vk" href="#" target="_blank" rel="noopener noreferrer">Поделиться ВКонтакте</a>
@@ -162,7 +162,10 @@ function nf(x,d){d=(d===undefined)?1:d;return x.toFixed(d).replace('.',',')}
 function calc(){
  var len=parseFloat($('drLen').value)||0, wid=parseFloat($('drWid').value)||0, dep=parseFloat($('drDep').value)||0;
  var digOut=len*wid*dep;
- var gravel=digOut*0.9;
+ var topsoilDepth=0.10, pipeDiameter=0.11;
+ var gravelDepth=Math.max(0,dep-topsoilDepth);
+ var pipeArea=Math.PI*Math.pow(pipeDiameter/2,2);
+ var gravel=Math.max(0,len*(wid*gravelDepth-pipeArea));
  var geo=len*(wid+2*dep);
  var price=parseFloat($('drPrice').value)||0;
  var cost=price>0?gravel*price:0;
