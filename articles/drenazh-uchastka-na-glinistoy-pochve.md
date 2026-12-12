@@ -116,16 +116,20 @@ images:
 <label class="md-dr__f"><span>Длина трассы, м</span><input type="number" id="drLen" value="20" min="1" max="500" step="1"></label>
 <label class="md-dr__f"><span>Ширина траншеи, м</span><input type="number" id="drWid" value="0.4" min="0.2" max="1.5" step="0.05"></label>
 <label class="md-dr__f"><span>Глубина траншеи, м</span><input type="number" id="drDep" value="0.6" min="0.3" max="2" step="0.05"></label>
+<label>Ширина рулона, м <select id="drRollWidth"><option value="1.5">1,5</option><option value="2">2</option><option value="3" selected>3</option></select></label>
+<label>Длина рулона, м <select id="drRollLength"><option value="25">25</option><option value="50">50</option></select></label>
+<label>Нахлёст на поперечном стыке, м <input id="drJoint" type="number" min="0" step="any" value="0.25" required></label>
 <label class="md-dr__f"><span>Цена щебня за м³, ₽ (необязательно)</span><input type="number" id="drPrice" value="" min="0" max="20000" step="50" placeholder="0"></label>
 </div>
 <div class="md-dr__res">
 <div class="md-dr__resitem"><span>Объём выемки грунта</span><b id="drDigOut">4,8 м³</b></div>
 <div class="md-dr__resitem"><span>Щебень (обсыпка)</span><b id="drGravel">3,81 м³</b></div>
 <div class="md-dr__resitem"><span>Труба</span><b id="drPipe">20 м</b></div>
-<div class="md-dr__resitem"><span>Геотекстиль</span><b id="drGeo">32 м²</b></div>
+<div class="md-dr__resitem"><span>Геотекстиль</span><b id="drGeo">41 м²</b></div>
 <div class="md-dr__resitem" id="drCostWrap" hidden><span>Стоимость щебня</span><b id="drCost">—</b></div>
 </div>
-<p class="md-dr__note">Расчёт для прямоугольной траншеи с одной трубой наружным диаметром 110 мм и слоем грунта 10 см сверху. Из объёма траншеи вычтены верхний слой и объём трубы по наружному диаметру. Результат указан без запаса на закупку. Здесь учтено полотно по дну и двум стенкам. Верх обсыпки и нахлёст посчитайте в <a href="https://mir-doma.pro/geotekstil-dlya-drenazha/">калькуляторе раскроя геотекстиля</a>.</p>
+<p id="drOrder" aria-live="polite">Полоса 2,05 м. Один рулон 3 × 25 м, остаток 3 × 5 м.</p>
+<p class="md-dr__note">Для одной прямой ветки с трубой наружным диаметром 110 мм оставляем сверху 10 см грунта. Полотно закрывает дно, боковые стороны и верх щебня с нахлёстом 25 см. Расход в траншее дан до припусков на стыки. Для закупки калькулятор учитывает поперечные стыки между рулонами. Торцевой остаток указан для укладки всей ширины. Излишек ширины подрежьте или заверните по схеме узла. Проверьте величину нахлёстов по инструкции. Для другого сечения и нахлёста используйте <a href="https://mir-doma.pro/geotekstil-dlya-drenazha/">сравнение паспортов и калькулятор раскроя</a>.</p>
 <div class="md-dr__actions">
 <button type="button" id="drCopy" class="md-dr__btn md-dr__btn--main">Скопировать результат</button>
 <a id="drVk" class="md-dr__btn md-dr__btn--vk" href="#" target="_blank" rel="noopener noreferrer">Поделиться ВКонтакте</a>
@@ -163,14 +167,41 @@ images:
 (function(){
 var $=function(id){return document.getElementById(id)};
 function nf(x,d){d=(d===undefined)?1:d;return x.toFixed(d).replace('.',',')}
+function rollEstimate(strip, length, overlap, rollWidth, rollLength, joint) {
+  const fmt = n => new Intl.NumberFormat('ru-RU', {maximumFractionDigits: 3}).format(n);
+  if (strip - rollWidth > 1e-9) {
+    return 'Для цельной полосы требуется ' + fmt(strip) + ' м. Рулон шириной ' + fmt(rollWidth) +
+      ' м уже на ' + fmt(strip - rollWidth) + ' м. Выберите более широкий рулон.';
+  }
+  if (joint >= rollLength) return 'Поперечный нахлёст должен быть короче рулона.';
+  // Первый рулон покрывает полную длину, каждый следующий теряет длину нахлёста.
+  const rolls = 1 + Math.max(0, Math.ceil((length - rollLength - 1e-9) / (rollLength - joint)));
+  const used = length + (rolls - 1) * joint;
+  const tail = Math.max(0, rolls * rollLength - used);
+  const surplus = Math.max(0, rollWidth - strip);
+  return 'Рулонов: ' + rolls + ' × (' + fmt(rollWidth) + ' × ' + fmt(rollLength) +
+    ' м). Закупка ' + fmt(rolls * rollWidth * rollLength) + ' м². Торцевой остаток ' +
+    fmt(rollWidth) + ' × ' + fmt(tail) + ' м (' + fmt(rollWidth * tail) +
+    ' м²). Поперечных стыков: ' + (rolls - 1) + '. Добавочная ширина ' + fmt(surplus) +
+    ' м. При укладке всей ширины перекрытие по контуру ' + fmt(overlap + surplus) + ' м.';
+}
 function calc(){
  var len=parseFloat($('drLen').value)||0, wid=parseFloat($('drWid').value)||0, dep=parseFloat($('drDep').value)||0;
+ if (['drLen','drWid','drDep','drJoint'].some(id => !$(id).value || ($(id).validity && !$(id).validity.valid))) {
+   ['drDigOut','drGravel','drPipe','drGeo'].forEach(id => $(id).textContent='—');
+   $('drOrder').textContent='Проверьте размеры и нахлёст.';
+   $('drCostWrap').hidden=true;
+   return null;
+ }
  var digOut=len*wid*dep;
  var topsoilDepth=0.10, pipeDiameter=0.11;
  var gravelDepth=Math.max(0,dep-topsoilDepth);
  var pipeArea=Math.PI*Math.pow(pipeDiameter/2,2);
  var gravel=Math.max(0,len*(wid*gravelDepth-pipeArea));
- var geo=len*(wid+2*dep);
+ var strip=2*(wid+gravelDepth)+0.25;
+ var geo=len*strip;
+ var order=rollEstimate(strip,len,0.25,Number($('drRollWidth').value),Number($('drRollLength').value),Number($('drJoint').value));
+ $('drOrder').textContent='Полоса '+nf(strip,2)+' м. '+order;
  var price=parseFloat($('drPrice').value)||0;
  var cost=price>0?gravel*price:0;
  $('drDigOut').textContent=nf(digOut,2)+' м³';
@@ -183,6 +214,7 @@ function calc(){
 }
 function shortText(){
  var d=calc();
+ if(!d) return $('drOrder').textContent;
  var t='Дренаж '+nf(d.len,0)+' м: щебня '+nf(d.gravel,2)+' м³, геотекстиля '+nf(d.geo,1)+' м²';
  if(d.cost>0) t+=', ≈'+nf(d.cost,0)+' ₽ за щебень';
  t+='. Расчёт: mir-doma.pro/drenazh-uchastka-na-glinistoy-pochve/';
@@ -190,11 +222,13 @@ function shortText(){
 }
 function report(){
  var d=calc();
+ if(!d) return $('drOrder').textContent;
  var t='РАСЧЁТ ДРЕНАЖНОЙ ТРАНШЕИ\n';
  t+='Объём выемки грунта: '+nf(d.digOut,2)+' м³\n';
  t+='Щебень (обсыпка): '+nf(d.gravel,2)+' м³\n';
  t+='Труба: '+nf(d.len,0)+' м\n';
  t+='Геотекстиль: '+nf(d.geo,1)+' м²\n';
+ t+=$('drOrder').textContent+'\n';
  if(d.cost>0) t+='Стоимость щебня: '+nf(d.cost,0)+' ₽\n';
  t+='\nИсточник: mir-doma.pro/drenazh-uchastka-na-glinistoy-pochve/';
  return t;
@@ -206,7 +240,7 @@ function updateShareLinks(){
  $('drTg').href='https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(text);
 }
 function recalc(){ calc(); updateShareLinks(); }
-['drLen','drWid','drDep','drPrice'].forEach(function(id){
+['drLen','drWid','drDep','drPrice','drRollWidth','drRollLength','drJoint'].forEach(function(id){
  var el=$(id); el.addEventListener('input',recalc); el.addEventListener('change',recalc);
 });
 function flash(msg){$('drStatus').textContent=msg;setTimeout(function(){$('drStatus').textContent='';},2600);}
