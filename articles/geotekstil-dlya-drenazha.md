@@ -9,6 +9,7 @@ tags:
   - дренаж участка
   - ландшафтный дизайн
 status: draft
+adopt_existing: true
 images:
   - images/geotekstil-dlya-drenazha-1.jpg
   - images/geotekstil-dlya-drenazha-2.jpg
