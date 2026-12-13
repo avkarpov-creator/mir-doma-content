@@ -118,7 +118,7 @@ wordpress_id	url	статус_разбора	заметка
 1367	https://mir-doma.pro/vodostok-svoimi-rukami/	в очереди	—
 1378	https://mir-doma.pro/chem-pokryt-kryshu-dachi/	в очереди	—
 1382	https://mir-doma.pro/uteplenie-kryshi-i-mansardy/	в очереди	—
-1403	https://mir-doma.pro/oboi-na-holodnoy-verande/	план на согласовании	13.12 снята база GSC, Метрики и индексации. Выпуска по плану пока нет.
+1403	https://mir-doma.pro/oboi-na-holodnoy-verande/	готова к импорту	Разбор завершён. Чекер прошёл 33 сценария; ожидает ручного импорта и проверки HTML.
 1423	https://mir-doma.pro/chem-obshit-naves-iznutri/	в очереди	—
 1444	https://mir-doma.pro/naves-dlya-mangala-svoimi-rukami/	в очереди	—
 1454	https://mir-doma.pro/polki-v-pogreb-svoimi-rukami/	в очереди	—
