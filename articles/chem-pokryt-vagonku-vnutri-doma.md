@@ -11,6 +11,7 @@ tags:
   - краска по дереву
   - калькулятор
 status: draft
+adopt_existing: true
 images:
   - images/chem-pokryt-vagonku-vnutri-doma.jpg
   - images/chem-pokryt-vagonku-vnutri-doma-2.jpg
@@ -69,6 +70,8 @@ images:
 краска закрывает сучки и смолу полностью.
 
 ![Образцы вагонки под лаком, маслом, белой лазурью и краской рядом](images/chem-pokryt-vagonku-vnutri-doma-2.jpg)
+
+Если выбираете между деревянной подшивкой и полотном, сравните [варианты натяжного потолка для холодной дачи](https://mir-doma.pro/natyazhnoy-potolok-na-neotaplivaemoy-dache/).
 
 ## Почему вагонка желтеет и как этого избежать
 
