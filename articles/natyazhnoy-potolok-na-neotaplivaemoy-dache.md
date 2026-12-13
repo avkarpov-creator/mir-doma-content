@@ -107,7 +107,6 @@ images:
     { name: 'MSD Cold Stretch', offers: [[-20, 60, 680], [-30, 60, 990]] },
     { name: 'D-Premium (Descor)', offers: [[-40, 80, 970], [-30, 60, 1550]] }
   ];
-
   function calculate() {
     const mode = field('Mode').value;
     field('VerandaField').hidden = mode !== 'veranda';
@@ -148,7 +147,7 @@ images:
     }
     const output = field('Out');
     output.classList.toggle('is-warn', wet || outside);
-    output.textContent = notes.join('\n');
+    output.textContent = notes.join(String.fromCharCode(10));
   }
   panel.addEventListener('input', calculate);
   panel.addEventListener('change', calculate);
