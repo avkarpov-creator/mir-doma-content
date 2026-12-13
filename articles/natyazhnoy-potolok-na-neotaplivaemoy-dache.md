@@ -110,7 +110,7 @@ images:
   function calculate() {
     const mode = field('Mode').value;
     field('VerandaField').hidden = mode !== 'veranda';
-    const outside = mode === 'veranda' && field('Veranda').value === 'open';
+    const outside = mode === 'veranda' ? field('Veranda').value === 'open' : false;
     const wet = field('Roof').value === 'doubt';
     const notes = [];
     if (wet) notes.push('Сначала осмотрите кровлю, устраните течь и просушите перекрытие. Расчёт относится к комнате после ремонта.');
@@ -118,26 +118,30 @@ images:
     const width = Number(field('W').value);
     const lights = field('Lights').value;
     const temp = field('Temp').value;
-    const validSide = side => side >= 0.5 && side <= 30 && Number.isInteger(side * 10);
+    const invalidSide = side => 0.5 > side || side > 30 || !Number.isInteger(side * 10);
     if (outside) notes.push('Открытая веранда: нужен допуск всей системы к ветру и осадкам. Для этой площадки запросите отдельную смету.');
     if (mode === 'visits') notes.push('Для наездов берите минимум до растопки. Согласуйте режим прогрева и избегайте горячей струи у полотна.');
     if (mode === 'duty') notes.push('Для дежурного отопления учтите отключения и минимум у наружной стены.');
     if (mode === 'empty') notes.push('Для пустующего дома учитывайте самый холодный период между приездами.');
-    if (!validSide(length) || !validSide(width)) {
+    if (invalidSide(length) || invalidSide(width)) {
       notes.push('Введите длину и ширину от 0,5 до 30 м с шагом 0,1 м.');
     } else {
       const area = length * width;
       const perimeter = 2 * (length + width);
       notes.push('Площадь ' + number(area) + ' м². Периметр ' + number(perimeter) + ' м. Профиль с запасом 5% — ' + number(perimeter * 1.05) + ' м.');
-      if (lights !== '' && Number.isInteger(Number(lights)) && Number(lights) >= 0) notes.push('Термокольца по числу указанных светильников: ' + lights + ' шт. Решётки — по решению монтажника.');
-      else notes.push('Для подсчёта термоколец введите целое число светильников от нуля.');
+      if (lights === '' || !Number.isInteger(Number(lights)) || 0 > Number(lights)) notes.push('Для подсчёта термоколец введите целое число светильников от нуля.');
+      else notes.push('Термокольца по числу указанных светильников: ' + lights + ' шт. Решётки — по решению монтажника.');
       if (!outside) {
         if (temp === '' || !Number.isFinite(Number(temp))) {
           notes.push('Измерьте зимний минимум. В промерзающем доме рассмотрите Cold Stretch и ткань в пределах температур из таблицы.');
         } else {
           const estimates = [];
           for (const material of materials) {
-            const prices = material.offers.filter(([low, high]) => Number(temp) >= low && Number(temp) <= high).map(([, , rate]) => number(area * rate));
+            const prices = [];
+            for (const [low, high, rate] of material.offers) {
+              if (low > Number(temp) || Number(temp) > high) continue;
+              prices.push(number(area * rate));
+            }
             if (prices.length) estimates.push(material.name + ' — ' + prices.join('–') + ' ₽' + (prices.length === 1 ? ' (одно предложение)' : ''));
           }
           if (estimates.length) notes.push('По температуре подходят (Москва и область, 13.12.2026, полотно с установкой):', ...estimates);
