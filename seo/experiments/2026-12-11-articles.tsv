@@ -118,7 +118,7 @@ wordpress_id	url	статус_разбора	заметка
 1367	https://mir-doma.pro/vodostok-svoimi-rukami/	в очереди	—
 1378	https://mir-doma.pro/chem-pokryt-kryshu-dachi/	в очереди	—
 1382	https://mir-doma.pro/uteplenie-kryshi-i-mansardy/	в очереди	—
-1403	https://mir-doma.pro/oboi-na-holodnoy-verande/	готова к импорту	Разбор завершён. Чекер прошёл 33 сценария; ожидает ручного импорта и проверки HTML.
+1403	https://mir-doma.pro/oboi-na-holodnoy-verande/	опубликована / мониторинг	Выпуск 69bfeaf принят 13 декабря. 14 декабря подтверждён чекер в публичном HTML.
 1423	https://mir-doma.pro/chem-obshit-naves-iznutri/	в очереди	—
 1444	https://mir-doma.pro/naves-dlya-mangala-svoimi-rukami/	в очереди	—
 1454	https://mir-doma.pro/polki-v-pogreb-svoimi-rukami/	в очереди	—
@@ -210,7 +210,7 @@ wordpress_id	url	статус_разбора	заметка
 2486	https://mir-doma.pro/kak-vybrat-zemelnyy-uchastok-dlya-dachi/	в очереди	—
 2500	https://mir-doma.pro/kak-uvelichit-moshchnost-elektrichestva-na-uchastke/	в очереди	—
 2511	https://mir-doma.pro/drovyanaya-ili-elektricheskaya-pech-dlya-bani/	в очереди	—
-2519	https://mir-doma.pro/umnaya-rozetka-dlya-dachi/	в очереди	—
+2519	https://mir-doma.pro/umnaya-rozetka-dlya-dachi/	готова к импорту	Разбор завершён. Проверки на лампе и расчёт кВт·ч. Публичный HTML до выпуска содержал прежний совет 1,5×.
 2529	https://mir-doma.pro/morozilnyy-lar-ili-morozilnaya-kamera/	в очереди	—
 2539	https://mir-doma.pro/kogda-vykapyvat-morkov-i-sveklu/	в очереди	—
 2546	https://mir-doma.pro/koptilnya-goryachego-kopcheniya-svoimi-rukami/	в очереди	—
