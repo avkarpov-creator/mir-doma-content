@@ -2,7 +2,7 @@
 title: "Видеонаблюдение на даче своими руками: как настроить без интернета"
 slug: "videonablyudenie-na-dache-svoimi-rukami"
 seo_title: "Видеонаблюдение на даче своими руками без интернета"
-seo_description: "Как настроить видеонаблюдение на даче своими руками: Wi-Fi, 4G или GSM-камера, работа без интернета, расчёт трафика. Пошаговая инструкция и калькулятор."
+seo_description: "Видеонаблюдение на даче своими руками: настройка просмотра с телефона, запись без интернета на SD-карту, Wi-Fi и 4G/LTE. Калькулятор трафика для выбора тарифа."
 focus_keyword: "видеонаблюдение на даче своими руками"
 category: "Умный дом и автоматика для дачи"
 tags:
@@ -22,13 +22,13 @@ images:
 
 # Видеонаблюдение на даче своими руками: как настроить без интернета
 
-Дача обычно пустует всю рабочую неделю, а зимой — по несколько месяцев
-подряд, и именно в это время туда чаще всего забираются воры. Организовать
-видеонаблюдение на даче своими руками можно даже там, где нет ни
-стационарного интернета, ни постоянного электричества — камера получает
-питание от розетки или батареи, а видео передаёт через мобильную сеть.
-Разберём, какие варианты подходят для участка без интернета, как выбрать
-камеру и сколько мобильного трафика она съест за месяц.
+Сначала решите, когда вам нужна запись с дачи. Чтобы посмотреть события после приезда, достаточно локального архива. Для прямого эфира на телефоне в городе камере нужен выход в интернет. Выбор зависит от связи на участке:
+
+- **Совсем нет сети.** Выберите камеру с автономной записью на SD-карту. Проверьте в инструкции, сможет ли она записывать события после первоначальной настройки без доступа к серверу.
+- **Есть мобильная связь.** 4G-камера с SIM передаст видео через сеть оператора. Проверьте LTE у точки монтажа, прежде чем покупать тариф.
+- **Есть интернет и роутер.** Wi-Fi-камера подключится к домашней сети. Если модель поддерживает карту памяти, архив можно хранить на даче.
+
+Уже смонтировали камеру? [Переходите сразу к пошаговой инструкции по настройке просмотра с телефона](#kak-nastroit-prosmotr-s-telefona).
 
 ![Камера видеонаблюдения на фасаде дачного дома под навесом крыши](images/videonablyudenie-na-dache-svoimi-rukami.jpg)
 
@@ -37,13 +37,8 @@ images:
 Все камеры для частного участка делятся на четыре типа по способу передачи
 сигнала — от этого зависит, нужен ли на даче интернет вообще.
 
-- **Wi-Fi-камера** — работает через домашний роутер, видео пишется в облако
-  или на карту памяти, просмотр — через приложение с телефона. Требует
-  постоянного интернета на участке (как его провести и что выбрать
-  между 4G, оптикой и спутником — в статье [«Как провести интернет на
-  дачу»](https://mir-doma.pro/internet-na-dachu/)) — та же зависимость, из-за которой
-  на морозе и при слабой сети отваливаются умные розетки; разбор их
-  минусов — в статье [«Умная розетка для дачи»](https://mir-doma.pro/umnaya-rozetka-dlya-dachi/).
+- **Wi-Fi-камера** подключается к роутеру. Для просмотра из города и загрузки в облако нужен внешний интернет. Возможность записи на карту при обрыве связи зависит от модели. Варианты подключения участка разобраны в статье [«Как провести интернет на дачу»](https://mir-doma.pro/internet-na-dachu/).
+
 - **4G/LTE-камера** — со своей SIM-картой, передаёт видео через мобильную
   сеть напрямую в приложение, роутер не нужен.
 - **GSM-камера** — упрощённый вариант: шлёт SMS или MMS с фото при
@@ -89,8 +84,8 @@ LTE-сигнал хотя бы одного оператора.
 
 | Тип камеры | Нужен интернет на участке | Как приходит уведомление | Расходы в месяц | Когда выбрать |
 |---|---|---|---|---|
-| Wi-Fi-камера | Да, постоянный | Push в приложении, видеопоток онлайн | Только интернет, который уже оплачен | Дача с проведённым интернетом и Wi-Fi-роутером |
-| 4G/LTE-камера | Нет, своя SIM-карта | Push в приложении, видео в реальном времени | Тариф на мобильный интернет, 150–500 ₽ | Участок без интернета, нужен просмотр видео онлайн |
+| Wi-Fi-камера | Для удалённого просмотра через роутер | Push в приложении, видеопоток онлайн | Только интернет, который уже оплачен | Дача с проведённым интернетом и Wi-Fi-роутером |
+| 4G/LTE-камера | Мобильный интернет через свою SIM | Push в приложении, видео в реальном времени | Пакет данных по объёму передачи | Есть LTE, нужен просмотр из города |
 | GSM-камера | Нет | SMS или MMS с фото при движении | Минимальный тариф без интернет-пакета | Достаточно знать о самом факте вторжения |
 | Автономная на SD-карту | Не нужен | Нет уведомлений, только архив на карте | Разовая покупка карты памяти | Нужен только архив на случай разбирательства |
 
@@ -151,53 +146,59 @@ LTE-сигнал хотя бы одного оператора.
 3. **Проверьте связь как из города.** Отключите Wi-Fi на телефоне, оставьте
    мобильные данные и откройте прямой эфир. Пройдите перед камерой и проверьте
    уведомление и запись события, если вы включили эти функции.
-4. **Если видео видно только по Wi-Fi**, проверьте доступ камеры или
-   видеорегистратора в интернет и поддержку удалённого просмотра в приложении.
-   Система, которая пишет только на карту памяти без связи с интернетом,
-   продолжит запись на месте, а посмотреть её из города не получится.
+4. **Проверьте автономный архив.** Заранее включите запись событий на карту у модели, которая поддерживает её без внешней связи. Оставьте камеру включённой. У роутера временно отключите внешний канал, сохранив питание и Wi-Fi. У камеры с собственной SIM используйте предусмотренный инструкцией способ отключить мобильные данные. Зафиксируйте время и пройдите перед объективом. Верните связь, выберите в приложении архив **на карте** и найдите себя в кадре по времени. Так вы проверите, сохранилось ли событие, пока эфир был недоступен.
 
 ![Монтаж кронштейна камеры видеонаблюдения на деревянной стене дома](images/videonablyudenie-na-dache-svoimi-rukami-5.jpg)
 
 ## Калькулятор трафика для 4G-камеры
 
-Главный вопрос при выборе тарифа — сколько гигабайт камера съест за месяц.
-Введите разрешение и режим записи — калькулятор посчитает трафик в сутки и
-в месяц и подскажет, тариф какого объёма брать.
+Для выбора пакета SIM посчитайте минуты, когда камера **передаёт** видео. Сюда входят просмотр эфира и архива из города, а также отправка клипов в облако. Запись на карту памяти сама по себе мобильный трафик не расходует.
+
+Например, при потоке 2 Мбит/с и просмотре по 10 минут в день за 30 дней получится 2 × 10 × 60 × 30 / 8 000 = **4,5 ГБ** видео. В экономном режиме при 0,5 Мбит/с тот же просмотр потребует **1,125 ГБ**. Расчёт использует десятичные гигабайты, как в тарифах оператора.
 
 <!-- wp:html -->
 <div id="mdVnCalc" class="md-vn">
 <div class="md-vn__head">
 <h3 class="md-vn__title">Калькулятор трафика 4G-камеры</h3>
-<p class="md-vn__sub">Оценка усреднённая — реальный расход зависит от кодека (H.264/H.265) и сложности сцены в кадре.</p>
+<p class="md-vn__sub">Битрейт можно посмотреть в настройках потока камеры. Время эфира и удалённого просмотра архива сложите.</p>
 </div>
 <div class="md-vn__grid">
-<label class="md-vn__f"><span>Разрешение видео</span>
-<select id="vnRes">
-<option value="1">720p (HD)</option>
-<option value="2" selected>1080p (Full HD)</option>
-<option value="4">1440p (2K)</option>
-<option value="8">2160p (4K)</option>
+<label class="md-vn__f">Что делает камера<select id="vnMode">
+<option value="view" selected>Смотрю с телефона</option>
+<option value="sd">Только запись на SD-карту</option>
+<option value="cloud">Выгружаю клипы в облако</option>
+<option value="both">Смотрю и выгружаю</option>
 </select></label>
-<label class="md-vn__f"><span>Часов записи в сутки</span><input type="number" id="vnHours" value="3" min="0.1" max="24" step="0.1"></label>
-<label class="md-vn__f"><span>Дней в месяце</span><input type="number" id="vnDays" value="30" min="1" max="31" step="1"></label>
+<label id="vnQualityField" class="md-vn__f">Качество просмотра<select id="vnQuality">
+<option value="2" selected>Основной поток Full HD (около 2 Мбит/с)</option>
+<option value="0.5">Субпоток SD / Fluent (около 0,5 Мбит/с)</option>
+<option value="custom">Свой битрейт</option>
+</select></label>
+<label id="vnRateField" class="md-vn__f" hidden>Битрейт просмотра, Мбит/с<input id="vnRate" type="number" min="0.001" step="any" value="2" required></label>
+<label id="vnViewField" class="md-vn__f">Просмотр, минут в сутки<input id="vnView" type="number" min="0" max="1440" step="any" value="10" required></label>
+<label id="vnCloudRateField" class="md-vn__f" hidden>Битрейт облачных клипов, Мбит/с<input id="vnCloudRate" type="number" min="0.001" step="any" value="1" required></label>
+<label id="vnCloudField" class="md-vn__f" hidden>Выгрузка клипов, минут в сутки<input id="vnCloud" type="number" min="0" max="1440" step="any" value="5" required></label>
+<label class="md-vn__f">Дней расчёта<input id="vnDays" type="number" min="1" max="31" step="1" value="30" required></label>
 </div>
-<p class="md-vn__note">Для записи только по движению обычно набегает 1–4 часа реального видео в сутки. Для непрерывной записи 24/7 поставьте 24 часа.</p>
-<div class="md-vn__res">
-<div class="md-vn__resitem"><span>Трафик в сутки</span><b id="vnDay">0,8 ГБ</b></div>
-<div class="md-vn__resitem"><span>Трафик в месяц</span><b id="vnMonth">24,7 ГБ</b></div>
-<div class="md-vn__resitem"><span>Нужен тариф</span><b id="vnTariff">—</b></div>
+<p class="md-vn__note">Для камеры с активной SIM заложено около 0,2 ГБ за 30 дней на связь с сервисом и текстовые уведомления. Это ориентир: проверьте фактический расход у оператора. Без SIM и внешнего соединения локальный архив не требует тарифа.</p>
+<div class="md-vn__res" aria-live="polite">
+<div class="md-vn__resitem"><span>Передача видео за период</span><b id="vnMonth">4,5 ГБ</b></div>
+<div class="md-vn__resitem"><span>Фоновый трафик за период</span><b id="vnBackground">≈ 0,2 ГБ</b></div>
+<div class="md-vn__resitem"><span>Пакет для активной SIM</span><b id="vnTariff">от 5 ГБ</b></div>
 </div>
-<div class="md-vn__actions">
+
+<div id="vnActions" class="md-vn__actions">
 <button type="button" id="vnCopy" class="md-vn__btn md-vn__btn--main">Скопировать результат</button>
 <a id="vnVk" class="md-vn__btn md-vn__btn--vk" href="#" target="_blank" rel="noopener noreferrer">Поделиться ВКонтакте</a>
 <a id="vnTg" class="md-vn__btn md-vn__btn--tg" href="#" target="_blank" rel="noopener noreferrer">Поделиться в Telegram</a>
 <button type="button" id="vnShareNative" class="md-vn__btn" hidden>Поделиться…</button>
 <button type="button" id="vnPrint" class="md-vn__btn">Печать</button>
 </div>
-<p id="vnStatus" class="md-vn__status"></p>
+<p id="vnStatus" role="status" class="md-vn__status"></p>
 </div>
 <style>
 .md-vn{--vn-g:#2f6f9e;--vn-bd:#e2e2e2;--vn-bg:#f5f9fb;--vn-vk:#0077ff;--vn-tg:#26a5e4;max-width:760px;margin:28px auto;padding:20px;border:1px solid var(--vn-bd);border-radius:14px;background:#fff;font-family:inherit;color:#222;line-height:1.5;box-sizing:border-box}
+.md-vn [hidden]{display:none}
 .md-vn *{box-sizing:border-box}
 .md-vn__title{margin:0 0 6px;font-size:1.3em;color:var(--vn-g)}
 .md-vn__sub{margin:0 0 16px;font-size:.9em;color:#666}
@@ -221,56 +222,105 @@ LTE-сигнал хотя бы одного оператора.
 @media print{.md-vn__actions,.md-vn__status,.md-vn__sub{display:none}.md-vn{border:none;max-width:100%}}
 </style>
 <script>
-(function(){
-var $=function(id){return document.getElementById(id)};
-function nf(x,d){d=(d===undefined)?1:d;return x.toFixed(d).replace('.',',')}
-function calc(){
- var mbps=parseFloat($('vnRes').value)||2;
- var hours=parseFloat($('vnHours').value)||0;
- var days=parseFloat($('vnDays').value)||30;
- var MBps=mbps/8;
- var mbPerDay=MBps*3600*hours;
- var gbPerDay=mbPerDay/1024;
- var gbPerMonth=gbPerDay*days;
- var tariff;
- if(gbPerMonth<=5) tariff='от 5 ГБ (минимальный IoT-тариф)';
- else if(gbPerMonth<=15) tariff='от 15 ГБ';
- else if(gbPerMonth<=30) tariff='от 30 ГБ';
- else tariff='безлимитный тариф для видеонаблюдения';
- $('vnDay').textContent=nf(gbPerDay,2)+' ГБ';
- $('vnMonth').textContent=nf(gbPerMonth,1)+' ГБ';
- $('vnTariff').textContent=tariff;
- return {gbPerDay:gbPerDay,gbPerMonth:gbPerMonth,tariff:tariff,hours:hours,mbps:mbps};
-}
-function shortText(){
- var d=calc();
- return 'Камера '+d.mbps*8+'Мбит, '+d.hours+' ч записи в сутки — трафик ≈'+nf(d.gbPerMonth,1)+' ГБ/мес, нужен тариф '+d.tariff+'. Расчёт: mir-doma.pro/videonablyudenie-na-dache-svoimi-rukami/';
-}
-function updateShareLinks(){
- var url=location.href.split('#')[0];
- var text=shortText();
- $('vnVk').href='https://vk.com/share.php?url='+encodeURIComponent(url)+'&title='+encodeURIComponent('Расчёт трафика 4G-камеры')+'&description='+encodeURIComponent(text);
- $('vnTg').href='https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(text);
-}
-function recalc(){ calc(); updateShareLinks(); }
-['vnRes','vnHours','vnDays'].forEach(function(id){
- var el=$(id); el.addEventListener('input',recalc); el.addEventListener('change',recalc);
-});
-function flash(msg){$('vnStatus').textContent=msg;setTimeout(function(){$('vnStatus').textContent='';},2600);}
-$('vnCopy').addEventListener('click',function(){
- var t=shortText();
- function done(){flash('Результат скопирован');}
- if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){fb(t,done)});}else fb(t,done);
-});
-function fb(t,cb){var ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');cb();}catch(e){}document.body.removeChild(ta);}
-if(navigator.share){
- $('vnShareNative').hidden=false;
- $('vnShareNative').addEventListener('click',function(){
-  navigator.share({title:'Расчёт трафика 4G-камеры',text:shortText(),url:location.href.split('#')[0]}).catch(function(){});
- });
-}
-$('vnPrint').addEventListener('click',function(){window.print();});
-recalc();
+(function () {
+  function field(id) {
+    return document.getElementById(id);
+  }
+  var pageUrl = location.href.split('#')[0];
+  var format = new Intl.NumberFormat('ru-RU', {maximumSignificantDigits: 5});
+  var summary = '';
+  function number(id) {
+    var input = field(id);
+    if (!input.value.trim()) return NaN;
+    if (input.validity) {
+      if (!input.validity.valid) return NaN;
+    }
+    return Number(input.value);
+  }
+  function update() {
+    var mode = field('vnMode').value;
+    var view = mode === 'view' || mode === 'both';
+    var cloud = mode === 'cloud' || mode === 'both';
+    var quality = field('vnQuality').value;
+    field('vnQualityField').hidden = !view;
+    field('vnRateField').hidden = !view || quality !== 'custom';
+    field('vnViewField').hidden = !view;
+    field('vnCloudField').hidden = !cloud;
+    field('vnCloudRateField').hidden = !cloud;
+    var days = number('vnDays');
+    var parts = [];
+    var daily = 0;
+    function stream(label, rate, minutes) {
+      parts.push(label + ' ' + format.format(rate) + ' Мбит/с, ' + format.format(minutes) + ' мин/сут.');
+      return rate * minutes * 60 / 8000;
+    }
+    if (view) {
+      var rate = quality === 'custom' ? number('vnRate') : Number(quality);
+      daily += stream('Просмотр', rate, number('vnView'));
+    }
+    if (cloud) daily += stream('Облако', number('vnCloudRate'), number('vnCloud'));
+    if (mode === 'sd') parts.push('Запись только на SD-карту');
+    var video = daily * days;
+    var background = 0.2 * days / 30;
+    var total = video + background;
+    var valid = Number.isFinite(total);
+    field('vnActions').hidden = !valid;
+    field('vnStatus').textContent = valid ? '' : 'Проверьте выделенные поля: время от 0 до 1440 минут, положительный битрейт и от 1 до 31 целых дней.';
+    if (!valid) {
+      ['vnMonth', 'vnBackground', 'vnTariff'].forEach(function (id) { field(id).textContent = '—'; });
+      summary = '';
+      return;
+    }
+    var tariff = video === 0 ? 'IoT/М2М, пакет 0,5–1 ГБ' : 'от ' + Math.ceil(total).toLocaleString('ru-RU') + ' ГБ';
+    field('vnMonth').textContent = format.format(video) + ' ГБ';
+    field('vnBackground').textContent = '≈ ' + format.format(background) + ' ГБ';
+    field('vnTariff').textContent = tariff;
+    parts.push('За ' + days + ' дн.: видео ' + field('vnMonth').textContent + ', фон ' + field('vnBackground').textContent + ', пакет для SIM: ' + tariff + '.');
+    summary = parts.join(String.fromCharCode(10));
+    field('vnVk').href = 'https://vk.com/share.php?url=' + encodeURIComponent(pageUrl) + '&title=' + encodeURIComponent('Трафик 4G-камеры') + '&description=' + encodeURIComponent(summary);
+    field('vnTg').href = 'https://t.me/share/url?url=' + encodeURIComponent(pageUrl) + '&text=' + encodeURIComponent(summary);
+  }
+  ['vnMode','vnQuality','vnView','vnRate','vnCloudRate','vnCloud','vnDays'].forEach(function (id) {
+    field(id).addEventListener('input', update);
+    field(id).addEventListener('change', update);
+  });
+  function copied() {
+    field('vnStatus').textContent = 'Результат скопирован';
+  }
+  function fallbackCopy(text) {
+    var box = document.createElement('textarea');
+    box.value = text;
+    document.body.appendChild(box);
+    box.select();
+    try {
+      if (document.execCommand('copy')) copied();
+      else field('vnStatus').textContent = 'Скопируйте значения из блока результата.';
+    } catch (error) {
+      field('vnStatus').textContent = 'Скопируйте значения из блока результата.';
+    } finally {
+      box.remove();
+    }
+  }
+  field('vnCopy').addEventListener('click', function () {
+    var text = summary + String.fromCharCode(10) + pageUrl;
+    if (navigator.clipboard) {
+      if (navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(copied, function () { fallbackCopy(text); });
+        return;
+      }
+    }
+    fallbackCopy(text);
+  });
+  if (navigator.share) {
+    field('vnShareNative').hidden = false;
+    field('vnShareNative').addEventListener('click', function () {
+      navigator.share({title: 'Трафик 4G-камеры', text: summary, url: pageUrl}).catch(function (error) {
+        if (error.name !== 'AbortError') field('vnStatus').textContent = 'Воспользуйтесь кнопкой копирования.';
+      });
+    });
+  }
+  field('vnPrint').addEventListener('click', function () { window.print(); });
+  update();
 })();
 </script>
 <!-- /wp:html -->
@@ -278,6 +328,8 @@ recalc();
 Камера поможет посмотреть, что происходит на участке. Для первых признаков затопления настройте отдельное [уведомление о протечке на телефон](https://mir-doma.pro/uvedomlenie-o-protechke-na-dache/).
 
 ## Частые ошибки
+
+- **Попытка перезапустить зависший роутер из города через него же.** Когда связь пропала, команда из приложения может не дойти. Если блок питания подключён через [умную розетку для дачи](https://mir-doma.pro/umnaya-rozetka-dlya-dachi/), заранее проверьте локальный таймер перезапуска: он должен и выключить, и снова включить питание без доступа в интернет. На месте убедитесь, что после этого восстановились эфир и запись.
 
 - **Экономия на защите корпуса.** Камера без реального IP65+ перестаёт
   работать после первой же дождливой осени — на упаковке китайских камер
@@ -299,10 +351,7 @@ recalc();
 
 ### Можно ли настроить видеонаблюдение на даче без интернета
 
-Да — для этого берут 4G-камеру со своей SIM-картой: она работает через
-мобильную сеть напрямую, роутер и стационарный интернет на участке не
-нужны. Единственное условие — уверенный приём LTE хотя бы одного
-оператора в месте установки.
+Да. Камера с поддержкой автономной записи сохранит видео на карту, чтобы вы посмотрели его на месте. Для эфира и push-уведомлений в городе нужен интернет на участке. Если кабеля нет, подойдёт мобильная связь через SIM камеры или роутера.
 
 ### Можно ли смотреть видео с камеры на даче через телефон
 
@@ -313,10 +362,7 @@ recalc();
 
 ### Какой тариф выбрать для 4G-камеры на даче
 
-Зависит от режима записи: при записи только по движению обычно хватает
-5–15 ГБ в месяц, при постоянной записи 24/7 счёт идёт на десятки гигабайт
-и выгоднее безлимитный тариф для видеонаблюдения — точную цифру для своих
-настроек удобно прикинуть в калькуляторе выше.
+При активной SIM и записи только на карту начните с небольшого пакета 0,5–1 ГБ для служебной связи и текстовых уведомлений. Для просмотра на телефоне прибавьте объём переданного видео: 10 минут в день при 2 Мбит/с дают 4,5 ГБ за 30 дней. Выгрузку в облако учитывайте отдельно. Через несколько дней сверьте оценку со счётчиком оператора.
 
 ### Нужно ли разрешение на установку камеры на своём участке
 
