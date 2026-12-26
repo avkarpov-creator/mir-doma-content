@@ -15,7 +15,7 @@ wordpress_id	url	статус_разбора	заметка
 409	https://mir-doma.pro/muchnistaya-rosa-na-ogurtsah/	в очереди	—
 417	https://mir-doma.pro/vershinnaya-gnil-tomatov/	в очереди	—
 425	https://mir-doma.pro/pochemu-ogurtsy-gorchat/	в очереди	—
-433	https://mir-doma.pro/pomidory-ne-krasneyut/	в очереди	—
+433	https://mir-doma.pro/pomidory-ne-krasneyut/	в очереди	26.12 URL отсутствует в списке Яндекса. На сайте HTTP 200, index, собственный canonical.
 441	https://mir-doma.pro/kapelnyy-poliv-svoimi-rukami/	в очереди	—
 449	https://mir-doma.pro/sadovye-dorozhki-svoimi-rukami/	в очереди	—
 457	https://mir-doma.pro/zabor-iz-profnastila-svoimi-rukami/	в очереди	—
@@ -30,7 +30,7 @@ wordpress_id	url	статус_разбора	заметка
 529	https://mir-doma.pro/krysha-iz-profnastila-svoimi-rukami/	в очереди	—
 537	https://mir-doma.pro/mnogoletnie-tsvety-dlya-dachi/	в очереди	—
 544	https://mir-doma.pro/planirovka-uzkogo-uchastka-10-sotok/	в очереди	—
-552	https://mir-doma.pro/planirovka-uchastka-10-sotok-s-baney-garazhom/	в очереди	—
+552	https://mir-doma.pro/planirovka-uchastka-10-sotok-s-baney-garazhom/	проверена	26.12. Схемы и расчёт проверены на сайте. Без правок. GSC 223 → 325 показов, 2 → 5 кликов.
 577	https://mir-doma.pro/oshibki-planirovki-uchastka/	в очереди	—
 587	https://mir-doma.pro/slizni-na-ogorode/	в очереди	—
 595	https://mir-doma.pro/opadayut-zavyazi-u-pomidorov/	в очереди	—
@@ -78,7 +78,7 @@ wordpress_id	url	статус_разбора	заметка
 943	https://mir-doma.pro/antraknoz-ogurtsov/	в очереди	—
 950	https://mir-doma.pro/bakterioz-ogurtsov/	в очереди	—
 962	https://mir-doma.pro/uteplenie-ppu/	в очереди	—
-971	https://mir-doma.pro/uteplenie-sten-snaruzhi/	в очереди	—
+971	https://mir-doma.pro/uteplenie-sten-snaruzhi/	в очереди	Приоритет. HTTP 500 при обходе 17.11, исключение 02.12. 26.12 URL отсутствует в списке Яндекса. На сайте HTTP 200, index, собственный canonical.
 991	https://mir-doma.pro/uteplenie-okon-i-dverey/	в очереди	—
 1000	https://mir-doma.pro/konservaciya-dachi-na-zimu/	в очереди	—
 1009	https://mir-doma.pro/kotel-dlya-dachi/	в очереди	—
@@ -201,7 +201,7 @@ wordpress_id	url	статус_разбора	заметка
 2369	https://mir-doma.pro/remont-pechi-na-dache/	в очереди	—
 2370	https://mir-doma.pro/ventilyaciya-v-bane-svoimi-rukami/	в очереди	—
 2371	https://mir-doma.pro/vnekornevaya-podkormka-osenyu/	в очереди	—
-2424	https://mir-doma.pro/videonablyudenie-na-dache-svoimi-rukami/	опубликована / мониторинг	Выпуск 9c05b88 подтверждён 23.12 в HTML и REST. Контрольные расчёты опубликованного блока прошли в Chromium.
+2424	https://mir-doma.pro/videonablyudenie-na-dache-svoimi-rukami/	опубликована / мониторинг	Выпуск 9c05b88 подтверждён 23.12 в HTML и REST. Контрольные расчёты опубликованного блока прошли в Chromium. На 26.12 Google сообщает об обходе 11.10 до выпуска.
 2433	https://mir-doma.pro/gsm-signalizaciya-dlya-dachi-svoimi-rukami/	в очереди	—
 2444	https://mir-doma.pro/kalkulyatory-dlya-dachi-i-stroiki/	в очереди	—
 2458	https://mir-doma.pro/kakoy-obogrevatel-vybrat-dlya-dachi/	в очереди	—
@@ -256,7 +256,7 @@ wordpress_id	url	статус_разбора	заметка
 3048	https://mir-doma.pro/kompost-peregnoy-i-navoz-v-chem-raznica/	в очереди	—
 3058	https://mir-doma.pro/beton-dlya-stolbov-zabora/	в очереди	—
 3066	https://mir-doma.pro/kak-prochistit-dymokhod-v-bane/	в очереди	—
-3074	https://mir-doma.pro/kak-uteplit-kolodec-na-zimu/	в очереди	—
+3074	https://mir-doma.pro/kak-uteplit-kolodec-na-zimu/	в очереди	26.12 URL отсутствует в списке Яндекса. На сайте HTTP 200, index, собственный canonical.
 3090	https://mir-doma.pro/chem-obrabotat-vishnyu-osenyu/	в очереди	—
 3097	https://mir-doma.pro/chem-pokryt-vagonku-vnutri-doma/	в очереди	—
 3104	https://mir-doma.pro/lestnica-v-pogreb-svoimi-rukami/	в очереди	—
@@ -266,7 +266,7 @@ wordpress_id	url	статус_разбора	заметка
 3206	https://mir-doma.pro/geotekstil-dlya-drenazha/	проверена	Сравнение рулонов, пример 1,5 и 1,75 м подтверждён в HTML и REST 12.12
 3217	https://mir-doma.pro/drenazhnyy-nasos-dlya-kolodtsa/	в очереди	—
 3224	https://mir-doma.pro/fitolampa-dlya-rassady-na-podokonnike/	в очереди	—
-3233	https://mir-doma.pro/kalkulyator-poseva-rassady/	в очереди	—
+3233	https://mir-doma.pro/kalkulyator-poseva-rassady/	в очереди	26.12 URL отсутствует в списке Яндекса. На сайте HTTP 200, index, собственный canonical.
 3241	https://mir-doma.pro/otvod-vody-s-uchastka-bez-kanavy/	в очереди	—
 3249	https://mir-doma.pro/raschet-grunta-dlya-podnyatiya-uchastka/	в очереди	—
 3256	https://mir-doma.pro/rassada-v-teplitse-pri-zamorozkah/	в очереди	—
