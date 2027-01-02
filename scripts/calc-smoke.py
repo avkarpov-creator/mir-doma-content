@@ -2,7 +2,7 @@
 """Дымовой тест JS-калькуляторов в статьях.
 
 Для каждого блока <!-- wp:html --> со <script> строит заглушку DOM со значениями
-полей по умолчанию, исполняет скрипт в node, вызывает обработчики input/change
+полей по умолчанию, исполняет скрипт в node, вызывает обработчики input/change/submit
 и проверяет, что вывод не пустой и без NaN/undefined.
 
     python3 scripts/calc-smoke.py              # все статьи
@@ -44,10 +44,24 @@ for f in sorted(glob.glob('articles/*.md')):
             m=re.search(r'value="([^"]*)"[^>]*selected',body) or re.search(r'value="([^"]*)"',body)
             vals[sid]={'value':m.group(1) if m else '','checked':False,'type':'select'}
         ids=re.findall(r'id="([^"]+)"',b)
+        forms={}
+        for attributes, body in re.findall(r'<form\b([^>]*)>(.*?)</form>', b, re.S):
+            form_id = re.search(r'\bid="([^"]+)"', attributes)
+            if not form_id:
+                continue
+            fields = {}
+            for attributes in re.findall(r'<(?:input|textarea|select)\b([^>]*)>', body):
+                field_id = re.search(r'\bid="([^"]+)"', attributes)
+                name = re.search(r'\bname="([^"]+)"', attributes)
+                if field_id and name:
+                    fields[name.group(1)] = field_id.group(1)
+            forms[form_id.group(1)] = fields
         js='''
-var V=%s, IDS=%s, els={};
+var V=%s, IDS=%s, FORMS=%s, els={};
 function mk(id){var v=V[id]||{value:'',checked:false};return {id:id,value:v.value,checked:v.checked,type:v.type,textContent:'',innerHTML:'',className:'',style:{},dataset:{},
- classList:{add(){},remove(){},toggle(){},contains(){return false}},_h:[],addEventListener(t,f){if(t==='input'||t==='change')this._h.push(f)},click(){},setAttribute(){},getAttribute(){return null},_c:[],firstChild:null,appendChild(c){this._c.push(c);this.firstChild=this._c[0];this.textContent+=(c&&c.textContent)||'';return c},removeChild(c){this._c.splice(this._c.indexOf(c),1);this.firstChild=this._c[0]||null;if(!this._c.length)this.textContent='';return c},querySelector(){return mk('_q')},querySelectorAll(){return []},closest(){return null},focus(){},select(){},remove(){}};}
+ get valueAsNumber(){return this.value.trim() ? Number(this.value) : NaN},
+ elements:{namedItem(name){const fields=FORMS[id];return fields && Object.hasOwn(fields,name) ? els[fields[name]] : null}},
+ classList:{add(){},remove(){},toggle(){},contains(){return false}},_h:[],addEventListener(t,f){if(t==='input'||t==='change'||t==='submit')this._h.push(f)},click(){},setAttribute(){},getAttribute(){return null},_c:[],firstChild:null,appendChild(c){this._c.push(c);this.firstChild=this._c[0];this.textContent+=(c&&c.textContent)||'';return c},removeChild(c){this._c.splice(this._c.indexOf(c),1);this.firstChild=this._c[0]||null;if(!this._c.length)this.textContent='';return c},querySelector(){return mk('_q')},querySelectorAll(){return []},closest(){return null},focus(){},select(){},remove(){}};}
 IDS.forEach(function(i){els[i]=mk(i)});
 var document={getElementById:function(i){return els[i]||null},getElementsByName:function(n){return IDS.filter(function(i){return i.indexOf(n)>=0}).map(function(i){return els[i]})},querySelector:function(){return null},querySelectorAll:function(){return []},createElement:function(){return mk('_c')},createTextNode:function(t){return {textContent:String(t)}},addEventListener(){},body:mk('_b')};
 var window={print(){},addEventListener(){},location:{href:''},navigator:{clipboard:{writeText(){return Promise.resolve()}}}}; var navigator=window.navigator; var location=window.location; var alert=function(){}; var localStorage={getItem(){return null},setItem(){}};
@@ -56,7 +70,7 @@ try{ %s
  var o=IDS.map(function(i){return els[i].textContent||els[i].innerHTML}).filter(Boolean);
  console.log(JSON.stringify({ok:true,out:o.join(' | ').slice(0,160)}));
 }catch(e){console.log(JSON.stringify({ok:false,err:String(e)}))}
-'''%(json.dumps(vals,ensure_ascii=False),json.dumps(ids),'\n'.join(scripts))
+'''%(json.dumps(vals,ensure_ascii=False),json.dumps(ids),json.dumps(forms,ensure_ascii=False),'\n'.join(scripts))
         p=os.path.join(S,'t.js'); open(p,'w',encoding='utf-8').write(js)
         r=subprocess.run([node,p],capture_output=True,text=True,timeout=20)
         res=(r.stdout.strip().splitlines() or ['{}'])[-1]

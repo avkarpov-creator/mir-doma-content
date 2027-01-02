@@ -1,0 +1,61 @@
+cluster	sample_no	page_type	source	url	observed
+beds	1	форумный дневник	FORUMHOUSE	https://www.forumhouse.ru/entries/13990/	Обустройство теплицы от владельца, полезно для бытовых решений
+beds	2	вопрос и ответы	7Дач	https://7dach.ru/19suxorukova88/kak-udobnee-sdelat-3-gryadki-v-teplice-3h6-m-172324.html	Фотографии и несколько реальных сочетаний ширины грядок и дорожек, спор об удобстве
+beds	3	редакционная инструкция	Петрович	https://znaet.petrovich.ru/blagoustroystvo/bani-besedki-drugie-stroeniya/teplitsy-ogorod/instruktsiya/gryadki-v-teplice/	Порядок выбора материалов, расположения и числа грядок, есть расчёт
+beds	4	инструкция	FlowerForest	https://flowerforest.ru/gradki-v-teplice/	Подбор размеров дорожек и ширины грядок
+beds	5	блог производителя	Полигаль Восток	https://polygalvostok.ru/blog/obustrojstvo-teplicy-iz-polikarbonata-vnutri-svoimi-rukami/	Устройство пространства, дорожек и грядок в теплице из поликарбоната
+beds	6	редакционная инструкция	Новый очаг	https://www.novochag.ru/dacha-and-garden/garden-house/kak-sdelat-idealnye-gryadki-v-teplice-sovetuyut-opytnye-ogorodniki/	Ширина, высота, расположение и рекомендации садоводов
+beds	7	каталог	КМЦИ	https://kmci.ru/teplica-3h6.html	Карточки теплиц с номинальными размерами 3 × 6 м, помогает учесть товарную часть запроса
+beds	8	сборник схем	Inmenso	https://inmenso.ru/gradki-v-teplicu-3h6.html	Несколько стандартных габаритов теплиц, схемы расположения
+beds	9	блог продавца	Урожайные грядки	https://urozhainye-gryadki.ru/blog/ocinkovannye-gryadki-dlya-teplicy-3x6/	Планировка участка теплицы для готовых оцинкованных коробов
+beds	10	инструкция	Remontgoda	https://remontgoda.ru/teplica-3-m-na-6-m-sborka-polikarbonata-i-video-3h6-certez-i-kak-sobrat-parnik-planirovka-metrov-i-cto-posadit/	Сборка каркаса и планировка объединены, узкий вопрос разбирается внутри большого материала
+peat	1	агрономическая инструкция	АгроXXI	https://www.agroxxi.ru/zhurnal-agromir-xxi/stati-rastenievodstvo/torfjanye-tabletki-kak-posadit-semena-marafon-sovetov-po-rassade-2021-ot-zelenoi-grjadki.html	Порядок посева семян, материал для начальной стадии
+peat	2	редакционная инструкция	Халва Медиа	https://media.halvacard.ru/dacha/kak-legko-vyrastit-rassadu-v-torfyanykh-tabletkakh	Краткое руководство по выращиванию рассады в таблетках
+peat	3	карточка товара	Светисад	https://svetisad.ru/product/torfyanye-tabletki-dlya-rassady	Информация о конкретной модели Jiffy 41 мм
+peat	4	инструкция	Sadik-i-Ogorod	https://sadik-i-ogorod.ru/ovoshhi/vyrashhivanie/vyrashhivanie-rassady-na-torfyanykh-subs/	Посев и выращивание на торфяном субстрате
+peat	5	опыт садовода	Огород23	https://ogorod23.ru/torfyanyye-tabletki/	Рекомендации и частный опыт применения
+peat	6	блог поставщика	New Seeds	https://new-seeds.com.ua/ru/blog/post/torfiani-tabletky-zvolozhennia-i-peresadka	Рекомендации о влажности, уходе и пересадке
+peat	7	публикация с экспертным источником	Владимирские ведомости	https://vedom.ru/news/2024/01/20/64860-v-rosselhozcentre-rasskazali-kak-pravilno-polzovatsya-torfyanymi	Разбор применения с рекомендациями местного Россельхозцентра
+peat	8	редакционная инструкция	Лайфхакер	https://lifehacker.ru/torfyanye-tabletki-dlya-rassady/	Выбор таблетки и последовательность применения
+peat	9	обсуждение	7Дач	https://7dach.ru/Tangeya/torfyanye-tabletki-delimsya-vpechatleniyami-i-svoimi-sovetami-160026.html	Личные впечатления и комментарии по обращению с оболочкой
+peat	10	документация производителя	Jiffy Group	https://jiffygroup.com/products/jiffy-pellets/?noredirect=en-US	Торфяные и кокосовые варианты, назначение оболочки и условия компостирования PLA
+condensation	1	экспертная статья	FORUMHOUSE	https://www.forumhouse.ru/journal/articles/8494-tyoplyi-montazh-okna-chto-eto-takoe-i-stoit-li-ovchinka-vydelki	Основные причины влаги, отопление, вентиляция и монтаж
+condensation	2	редакционное объяснение	Роскачество	https://rskrf.ru/tips/eksperty-obyasnyayut/pochemu-zapotevayut-plastikovye-okna-i-chto-s-etim-delat/	Общие причины запотевания окон и варианты устранения
+condensation	3	инструкция по эксплуатации	Софос	https://sofos.ru/wp-content/uploads/2023/02/instruktsiya-po-ekspluatatsii-pvh-konstruktsiy-variant.pdf#page=7	Объяснение конденсации в инструкции по пластиковым окнам
+condensation	4	FAQ оконной компании	СИНДИ	https://okna.spb.ru/faq	Практические ответы по эксплуатации и параметрам изделия
+condensation	5	паспорт изделия	Окна Панорама	https://www.oknapanorama.ru/files/docs/pasport_na_izdelie.pdf#page=24	Эксплуатационные требования для конкретных оконных изделий
+condensation	6	дискуссия	FORUMHOUSE	https://www.forumhouse.ru/threads/85753/page-127	Два пользовательских сценария, температура наружного воздуха, влажность и капли на холодном этаже
+condensation	7	дискуссия	ВашДом.RU	https://forum.vashdom.ru/threads/kondensat-na-oknax-i-otkosax.9290/	Отдельный вопрос про окна и прилегающие откосы
+condensation	8	блог оконной компании	Оконный Дизайн	https://windowdesign.ru/o-kompanii/stati/kondensat-ili-pochemu-plachut-okna	Причины появления капель и советы эксплуатации
+condensation	9	инструкция	Оконикс	https://www.okoniks.ru/upload/instrukctiya.pdf#page=2	Справочное объяснение для пользователей оконных конструкций
+condensation	10	нормативное издание	Минстрой, размещено на MegaNorm	https://meganorm.ru/mega_doc/norm/metodika/0/sp_538_1325800_2024_svod_pravil_konstruktsii_okonnye_i.html	СП о проектировании оконных и балконных конструкций, источник для проверки технических формулировок
+estimates	1	редакционная статья с экспертом	ЦИАН	https://www.cian.ru/stati-smeta-na-stroitelstvo-doma-chto-proverit-v-dogovore-346780/	Сравнение одинаковой площади при разных спецификациях и комплектациях
+estimates	2	блог подрядчика	БЭНПАН	https://benpan.ru/blog/kak-sravnit-smety-raznyh-podryadchikov-i-nayti-skrytye-raboty/	Различает фиксируемые объёмы и неизвестные работы, советует письменно согласовывать изменения
+estimates	3	экспертный блог	Смета-Петербург	https://www.smeta-peterburg.ru/materialy/yekspertnye_poyasneniya_kak_sravnivatj_smety_neskoljkih_podryadchikov	Экспертное пояснение к сравнению расчётов подрядчиков
+estimates	4	блог подрядчика	Фундамент в Тюмени	https://fundament-v-tyumeni.ru/blog/kak-sravnit-smety-na-stroitelstvo-doma/	Сверка версии проекта, комплектаций и соответствия оплаты этапам
+estimates	5	строительный ресурс	BuildingClub	https://buildingclub.ru/sravnit-smety-na-stroitelstvo-doma/	Страница по точному сценарию сравнения смет
+estimates	6	блог подрядчика	ДОМОВЕЦ	https://domovec.ru/blog/kak-chitat-smetu-na-stroitelstvo-doma/	Чтение строк, объёмов и характеристик, сравнение предложений разных компаний
+estimates	7	блог подрядчика	ЮГСДОМ	https://ugsdom.ru/blog/skrytye-rashody-pri-stroitelstve-doma	Таблица границ затрат на участок, дом, подключение и после стройки
+estimates	8	блог подрядчика	РИФТ	https://www.rift.ru/blog/kak-chitat-smetu-na-stroitelstvo-doma/	Разбор дополнительных расходов и фиксации границ и порядка пересчёта
+estimates	9	блог подрядчика	Логуш	https://logush.ru/blog/kak-proverit-smetu-podryadchika	Интент проверки готовой сметы до согласования
+estimates	10	блог подрядчика	ВТС-Эколоджи	https://www.vtsecology.ru/blog/21	Одинаковое техзадание, состав расчёта, механизм пересмотра цены
+meter	1	инструкция для потребителя	ЭлектрикМэн	https://www.electrikman.ru/guides/elektrika-guides/rezko-vyros-rashod-elektroenergii-kak-nayti-chto-motaet-schyotchik/	Объяснение резкого роста электропотребления
+meter	2	техническое обсуждение	Mastergrad	https://mastergrad.com/forums/t252548-sovmestnaya-rabota-mnogotarifnogo-i-odnotarifnogo-schetchika/	Пользовательский вопрос о совместной работе одно- и многотарифного счётчиков
+meter	3	инструкция для СНТ	Сам Электрик	https://samelectrik.ru/ulichnyy-schetchik-snt-rashozhdenie-47186.html	Расхождение между уличным и домашним учётом
+meter	4	инструкция для потребителя	Сам Электрик	https://samelectrik.ru/pochemu-schetchik-elektroenergii-stal-bolshe-motat.html	Резкий рост показаний и список возможных объяснений
+meter	5	техническое обсуждение	Строим Дом	https://www.stroimdom.com.ua/topic/44599-kuda-devaetsya-elektroenergiya/	Случай пользователя с непонятным расходом электроэнергии
+meter	6	техническое обсуждение	FORUMHOUSE	https://www.forumhouse.ru/threads/302122/page-168	Длинная ветка об особенностях показаний и учёта
+meter	7	инструкция сервиса	Ленремонт	https://www.lenremont.ru/pochemu-schetchik-mnogo-motaet.html	Перечень причин роста и практическая проверка
+meter	8	калькулятор	Элек.ру	https://www.elec.ru/calculators/power-usage/	Расчёт расхода и стоимости по мощности или разности показаний
+meter	9	энергосетевая компания	Россети Московский регион	https://rossetimr.ru/uchet/	Порядок замены и обращения по вопросам прибора учёта
+meter	10	газета энергосетей	Россети Северо-Запад	https://www.rosseti-sz.ru/upload/press/rossetinewspaper/Mrsk-np-06_web.pdf#page=4	Официальный информационный источник об учёте и счётчиках
+pile_floor	1	блог производителя	Ясно-Домик	https://minikarkas.ru/blog/pol-v-karkasnom-dome-na-vintovyh-svayah	Практический разбор пола и устройства перекрытия на сваях
+pile_floor	2	блог подрядчика	РИФТ	https://www.rift.ru/blog/pol-v-derevyannom-dome/	Сочетание конструкции, теплоизоляции и покрытия
+pile_floor	3	монтажная инструкция	BuildRussia	https://buildrussia.ru/uteplenie-pola-v-karkasnom-dome/	Инструкция по утеплению пола в каркасном доме
+pile_floor	4	блог поставщика	Погонажторг	https://pogonazhtorg.ru/uteplenie-pola-na-vintovyh-svaah/	Целевой разбор утепления перекрытия на сваях
+pile_floor	5	справочный материал	Ristroy	https://www.ristroy.ru/info/sposoby-uteplenija-pola-v-karkasnom-dome-na-svajah.html	Разные методы для пола каркасного дома на сваях
+pile_floor	6	строительный обзор	Фермеру от фермера	https://fermeram.com/uteplenie-svajnogo-fundamenta-i-pola.html	Связывает теплоизоляцию пола и свайного фундамента
+pile_floor	7	строительный обзор	Промсервис	https://gk-promservis.ru/uteplenie-pola-pri-svayno-vintovom-fundamente/	Утепление перекрытия при свайно-винтовом фундаменте
+pile_floor	8	блог подрядчика	ДомСтройТех	https://domstroyteh.ru/blog/kak-uteplit-karkasnyy-dom-svoimi-rukami-poshagovaya-instruktsiya.html	Пироги, материалы и ошибки при утеплении всего каркасного дома
+pile_floor	9	видео	YouTube	https://www.youtube.com/watch?v=HgssgRh6KU8	Демонстрация порядка слоёв пола по лагам
+pile_floor	10	строительный обзор	Term-Pro	https://term-pro.ru/utepliteli/ustrojstvo-pola-na-vintovyh-svayah.html	Схема конструкции пола и порядок слоёв для свай

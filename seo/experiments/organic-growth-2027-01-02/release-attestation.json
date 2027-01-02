@@ -1,0 +1,13 @@
+{
+  "project": "mir_doma_pro",
+  "reviewer": "Codex · независимый агент release_review",
+  "owner_authorization": "Владелец, 02.01.2027, согласие в чате на публикацию пяти статей после проверок и разрешение альтернативного независимого аудитора при недоступности Gemini.",
+  "replacement_reason": "gemini_oauth_unavailable",
+  "verdict": "approved",
+  "report": "release-audit.md",
+  "report_sha256": "a483aae57a2ddbd1d773bc65545e804fdaacaf0084aeba9f68fc32905f0c4d7e",
+  "packages": {
+    "gryadki-v-teplitse-3x6": "396f7f565cf89c3c50b314f767e637d674c9741db2fa9e48da8d09897956b2bf",
+    "torfyanye-tabletki-dlya-rassady": "e1fd92b528eeea36e6cf53b1395f92426e636f69ef4fa297f1ed5d3d75ae6529"
+  }
+}
